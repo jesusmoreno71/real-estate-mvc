@@ -2,12 +2,13 @@
 
 A full-stack real estate web application built using **Node.js**, **Express**, and the **Model-View-Controller (MVC)** architectural pattern. This project enables property management and user interaction with secure authentication workflows.
 
-> **Project Status:** 🟡 *In Active Development* — Core user authentication modules are currently implemented.
+> **Project Status:** 🟡 *In Active Development* — Complete user authentication and JWT session management modules are implemented.
 
 ## ✨ Implemented Features
 
 - **User Registration:** Account creation with form validation (`express-validator`), password hashing (`bcrypt`), and email confirmation tokens.
-- **Secure Login:** User authentication flow with cookie session handling (`cookie-parser`) and CSRF protection (`csurf`).
+- **Secure Login & JWT Authentication:** Stateless user authentication powered by **JSON Web Tokens (`jsonwebtoken`)** stored in HTTP-only cookies (`cookie-parser`), alongside CSRF protection (`csurf`).
+- **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
 - **MVC Architecture:** Clean separation of concerns across Models, Views, Controllers, and Routing layers.
 - **Server-Side Rendering & Styling:** Dynamic templates rendered with Pug and styled with Tailwind CSS.
@@ -27,7 +28,8 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **View Engine:** Pug
 - **Styling:** Tailwind CSS (compiled via PostCSS)
 - **Database & ORM:** MySQL (`mysql2`) & Sequelize
-- **Security & Utilities:** `bcrypt`, `csurf`, `cookie-parser`, `express-validator`, `dotenv`, `Nodemailer` (Mailtrap)
+- **Authentication & Security:** `jsonwebtoken` (JWT), `bcrypt`, `csurf`, `cookie-parser`, `express-validator`
+- **Utilities & Email:** `dotenv`, `Nodemailer` (Mailtrap)
 
 ## ⚙️ Development & Local Setup
 
