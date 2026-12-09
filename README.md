@@ -10,14 +10,14 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Secure Login & JWT Authentication:** Stateless user authentication powered by **JSON Web Tokens (`jsonwebtoken`)** stored in HTTP-only cookies (`cookie-parser`), alongside CSRF protection (`csurf`).
 - **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
-- **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and initial property creation form (`crear.pug`) for listing real estate.
+- **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and property creation form (`crear.pug`) featuring ad title, category, and price fields.
 - **Modular Layout & Conditional Navigation:** Reusable Pug header partial (`header.pug`) dynamically rendered in the base layout via state flags (`barra`).
 - **MVC Architecture:** Clean separation of concerns across Models, Views, Controllers, and Routing layers.
 - **Server-Side Rendering & Styling:** Dynamic templates rendered with Pug and styled with Tailwind CSS.
 
 ## 🗺️ Upcoming Roadmap
 
-- [ ] Complete property creation form fields (description, category, price, rooms, parking, WC, and map location).
+- [ ] Complete property creation form fields (description, rooms, parking, WC, and map location).
 - [ ] Backend validation and database persistence for new property listings.
 - [ ] Property image uploads (Dropzone / Multer) and gallery views.
 - [ ] Full CRUD operations (edit, delete, and toggle publication status) from the user dashboard.
