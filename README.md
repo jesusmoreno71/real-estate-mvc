@@ -2,7 +2,7 @@
 
 A full-stack real estate web application built using **Node.js**, **Express**, and the **Model-View-Controller (MVC)** architectural pattern. This project enables property management and user interaction with secure authentication workflows.
 
-> **Project Status:** 🟡 *In Active Development* — User authentication is complete, and the property management dashboard layout is currently underway.
+> **Project Status:** 🟡 *In Active Development* — User authentication is complete, and the property creation workflow and admin dashboard are currently underway.
 
 ## ✨ Implemented Features
 
@@ -10,18 +10,18 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Secure Login & JWT Authentication:** Stateless user authentication powered by **JSON Web Tokens (`jsonwebtoken`)** stored in HTTP-only cookies (`cookie-parser`), alongside CSRF protection (`csurf`).
 - **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
-- **Property Management Foundation:** Dedicated routing (`propiedadesRoutes`), controller structure (`propiedadController`), and initial administration panel (`admin.pug`).
+- **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and initial property creation form (`crear.pug`) for listing real estate.
 - **Modular Layout & Conditional Navigation:** Reusable Pug header partial (`header.pug`) dynamically rendered in the base layout via state flags (`barra`).
 - **MVC Architecture:** Clean separation of concerns across Models, Views, Controllers, and Routing layers.
 - **Server-Side Rendering & Styling:** Dynamic templates rendered with Pug and styled with Tailwind CSS.
 
 ## 🗺️ Upcoming Roadmap
 
-- [ ] User dashboard for property management (full CRUD operations & creation form).
-- [ ] Property image uploads and gallery views.
+- [ ] Complete property creation form fields (description, category, price, rooms, parking, WC, and map location).
+- [ ] Backend validation and database persistence for new property listings.
+- [ ] Property image uploads (Dropzone / Multer) and gallery views.
+- [ ] Full CRUD operations (edit, delete, and toggle publication status) from the user dashboard.
 - [ ] Public property catalog with search and category filters.
-- [ ] Interactive map integration for property locations.
-- [ ] Direct messaging system between buyers and sellers.
 
 ## 🛠️ Tech Stack
 
