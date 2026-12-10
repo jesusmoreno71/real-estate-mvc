@@ -11,6 +11,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
 - **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and property creation form (`crear.pug`) featuring ad title, category, price, dynamically rendered Pug selectors (`while` loops) for bedrooms, parking spaces, and bathrooms (WC), and an interactive map block for property geolocation.
+- **Client-Side Asset Bundling (Webpack):** Modular JavaScript architecture (`src/js/mapa.js`) compiled via Webpack (`webpack.config.js`) into `public/js/` with live watch mode (`npm run js`).
 - **Modular Layout & Conditional Navigation:** Reusable Pug header partial (`header.pug`) dynamically rendered via state flags (`barra`) and extensible `block scripts` support in the base layout (`index.pug`) for view-specific client-side scripts.
 - **MVC Architecture:** Clean separation of concerns across Models, Views, Controllers, and Routing layers.
 - **Server-Side Rendering & Styling:** Dynamic templates rendered with Pug and styled with Tailwind CSS.
@@ -28,7 +29,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Backend Runtime & Framework:** Node.js, Express.js
 - **Architecture:** Model-View-Controller (MVC)
 - **View Engine:** Pug
-- **Styling:** Tailwind CSS (compiled via PostCSS)
+- **Styling & Asset Bundling:** Tailwind CSS (compiled via PostCSS) & Webpack (`webpack`, `webpack-cli`)
 - **Database & ORM:** MySQL (`mysql2`) & Sequelize
 - **Authentication & Security:** `jsonwebtoken` (JWT), `bcrypt`, `csurf`, `cookie-parser`, `express-validator`
 - **Maps & Client Scripting:** Leaflet / Interactive Map Integration *(adjust if using Google Maps)*
