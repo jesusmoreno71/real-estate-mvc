@@ -10,7 +10,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Secure Login & JWT Authentication:** Stateless user authentication powered by **JSON Web Tokens (`jsonwebtoken`)** stored in HTTP-only cookies (`cookie-parser`), alongside CSRF protection (`csurf`).
 - **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
-- **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and property creation form (`crear.pug`) featuring ad title, category, price, dynamically rendered Pug selectors (`while` loops) for bedrooms, parking spaces, and bathrooms (WC), and an interactive **Leaflet** map (`#mapa`) with a draggable, auto-panning pin (`L.marker`) for property geolocation.
+- **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and property creation form (`crear.pug`) featuring ad title, category, price, dynamically rendered Pug selectors (`while` loops) for bedrooms, parking spaces, and bathrooms (WC), and an interactive **Leaflet** map (`#mapa`) with a draggable pin (`L.marker`) that extracts real-time latitude/longitude coordinates and smoothly re-centers the map view on drop.
 - **Client-Side Asset Bundling & Concurrent Watchers:** Modular JavaScript (`src/js/mapa.js`) compiled via Webpack (`webpack.config.js`) alongside Tailwind CSS (`PostCSS`), unified under a single concurrent watch script (`concurrently`).
 - **Modular Layout & Conditional Navigation:** Reusable Pug header partial (`header.pug`) dynamically rendered via state flags (`barra`), plus extensible `block styles` and `block scripts` hooks in the base layout (`index.pug`) for view-specific CSS libraries and client-side scripts.
 - **MVC Architecture:** Clean separation of concerns across Models, Views, Controllers, and Routing layers.
@@ -18,7 +18,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 
 ## 🗺️ Upcoming Roadmap
 
-- [ ] Complete property creation form (description field, reverse geocoding coordinates from map pin events, and form submission).
+- [ ] Complete property creation form (description field, reverse geocoding street address from pin coordinates, and form submission).
 - [ ] Backend validation and database persistence for new property listings.
 - [ ] Property image uploads (Dropzone / Multer) and gallery views.
 - [ ] Full CRUD operations (edit, delete, and toggle publication status) from the user dashboard.
