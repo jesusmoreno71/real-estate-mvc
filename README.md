@@ -10,7 +10,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 - **Secure Login & JWT Authentication:** Stateless user authentication powered by **JSON Web Tokens (`jsonwebtoken`)** stored in HTTP-only cookies (`cookie-parser`), alongside CSRF protection (`csurf`).
 - **Route Protection Middleware:** Custom authentication middleware verifying active JWT sessions to protect private views and user dashboards.
 - **Password Recovery:** Automated password reset workflow via email verification tokens powered by `Nodemailer`.
-- **Database Models & CLI Seeding:** Relational Sequelize models (`Usuario`, `Propiedad`, `Categoria`, `Precio`) in MySQL paired with a CLI-driven `seed/` module (`categorias.js` and `seeder.js` supporting `-i` import flags via `process.argv` and npm scripts) to automate initial catalog data insertion.
+- **Database Models & Concurrent CLI Seeding:** Relational Sequelize models (`Usuario`, `Propiedad`, `Categoria`, `Precio`) in MySQL paired with a CLI-driven `seed/` module (`categorias.js`, `precios.js`, and `seeder.js`) supporting `-i` import flags via `process.argv` and concurrent bulk insertion using `Promise.all()`.
 - **Property Management & Creation Flow:** Dedicated routing (`propiedadesRoutes`), controller handlers (`admin`, `crear`), administration panel (`admin.pug`), and property creation form (`crear.pug`) featuring ad title, description (`textarea`), category, price, dynamically rendered Pug selectors (`while` loops) for bedrooms, parking spaces, and bathrooms (WC), and an interactive **Leaflet** map (`#mapa`) with a draggable pin (`L.marker`) that extracts real-time latitude/longitude coordinates, performs reverse geocoding (`Esri Leaflet Geocoder`), displays the resolved street address in the UI (`.calle`) and marker popup (`LongLabel`), and populates hidden form inputs (`#calle`, `#lat`, `#lng`) for database persistence.
 - **Client-Side Asset Bundling & Concurrent Watchers:** Modular JavaScript (`src/js/mapa.js`) compiled via Webpack (`webpack.config.js`) alongside Tailwind CSS (`PostCSS`), unified under a single concurrent watch script (`concurrently`).
 - **Modular Layout & Conditional Navigation:** Reusable Pug header partial (`header.pug`) dynamically rendered via state flags (`barra`), plus extensible `block styles` and `block scripts` hooks in the base layout (`index.pug`) for view-specific CSS libraries and client-side scripts.
@@ -19,7 +19,7 @@ A full-stack real estate web application built using **Node.js**, **Express**, a
 
 ## 🗺️ Upcoming Roadmap
 
-- [ ] Complete database seeding (price tiers & data wipe flag), Sequelize model associations, and backend validation/persistence for new property listings.
+- [ ] Add database wipe/reset CLI flag to seeder, Sequelize model associations, and backend validation/persistence for new property listings.
 - [ ] Property image uploads (Dropzone / Multer) and gallery views.
 - [ ] Full CRUD operations (edit, delete, and toggle publication status) from the user dashboard.
 - [ ] Public property catalog with search and category filters.
